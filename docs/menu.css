@@ -5,11 +5,11 @@ html{scroll-padding-top:105px}
 .hero .copy{animation:aldar-rise .7s ease-out both}
 .hero-visual{min-height:320px;animation:aldar-rise .85s .13s ease-out both;isolation:isolate}
 .hero-image-frame{width:100%;position:relative;padding:6px;border:1px solid #d9b77e91;border-radius:22px;background:#1e1716;box-shadow:0 24px 60px #0004;overflow:hidden}
-.hero-image-frame>img{width:100%;display:block;aspect-ratio:4/3;object-fit:contain;background:#2b2020;border-radius:16px}
+.hero-image-frame>img{width:100%;display:block;height:auto;object-fit:contain;background:#2b2020;border-radius:16px}
 .hero-dish{position:absolute;bottom:6px;left:6px;right:6px;padding:35px 18px 13px;color:#fff;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;background:linear-gradient(transparent,#171211ee);border-radius:0 0 16px 16px}
 .hero-dish>span:first-child{grid-column:1/3;color:#f4d69b;font-size:10px;font-weight:800;letter-spacing:.13em}
 .hero-dish strong{font-size:clamp(16px,2.5vw,23px);line-height:1.4}.hero-price{color:#1a3028;background:#e8c98e;padding:5px 12px;border-radius:100px;font-weight:850;font-size:17px;white-space:nowrap}
-.hero .stamp{font-size:11px;bottom:-13px;right:12px;z-index:1;transform:rotate(5deg)}
+.hero .stamp{font-size:11px;top:-13px;bottom:auto;right:12px;z-index:1;transform:rotate(5deg)}
 .menu-main{background:linear-gradient(180deg,#fbf6ed,#f4ecdd)}
 .menu-intro{display:flex;gap:18px;align-items:center;justify-content:space-between}
 .menu-mark{border-left:1px solid #d5c29f;display:flex;flex-direction:column;min-width:105px;padding-inline:20px;color:#74562c;font-size:11px;text-align:center;line-height:1.3}
